@@ -1,0 +1,4 @@
+interface:
+  display_name: "玩具客服回复与质检"
+  short_description: "有温度的玩具售前售后与评价回复，附有依据的八维评分和优化建议"
+  default_prompt: "使用 $toy-customer-service，按已确认的店铺口径逐条回复顾客；如我提供客服文案，请评分、指出扣分依据并优化。"
